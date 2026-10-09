@@ -4274,36 +4274,6 @@
   },
   {
     "kind": "class",
-    "name": "CDOTA_Ability_Aghanim_Spear",
-    "extend": "CDOTABaseAbility",
-    "members": [
-      {
-        "kind": "function",
-        "name": "LaunchSpear",
-        "available": "server",
-        "description": "Launch Spear to a target position from a source position.",
-        "returns": [
-          "nil"
-        ],
-        "args": [
-          {
-            "name": "target",
-            "types": [
-              "unknown"
-            ]
-          },
-          {
-            "name": "start",
-            "types": [
-              "unknown"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "kind": "class",
     "name": "CDOTA_Ability_Animation_Attack",
     "extend": "CDOTABaseAbility",
     "members": [
@@ -5095,6 +5065,16 @@
       },
       {
         "kind": "function",
+        "name": "OnOtherAbilityUpgraded",
+        "available": "server",
+        "description": "Other ability gained a level.",
+        "returns": [
+          "nil"
+        ],
+        "args": []
+      },
+      {
+        "kind": "function",
         "name": "OnOwnerDied",
         "available": "server",
         "description": "Caster died.",
@@ -5340,6 +5320,16 @@
         "description": "Returns true if this ability will generate magic stick charges for nearby enemies.",
         "returns": [
           "bool"
+        ],
+        "args": []
+      },
+      {
+        "kind": "function",
+        "name": "RefreshAbilityValues",
+        "available": "server",
+        "description": "Refreshes ability values, if any.",
+        "returns": [
+          "nil"
         ],
         "args": []
       },
@@ -14272,6 +14262,16 @@
       },
       {
         "kind": "function",
+        "name": "OnOtherAbilityUpgraded",
+        "available": "server",
+        "description": "Other ability gained a level.",
+        "returns": [
+          "nil"
+        ],
+        "args": []
+      },
+      {
+        "kind": "function",
         "name": "OnOwnerDied",
         "available": "server",
         "description": "Caster died.",
@@ -14396,6 +14396,16 @@
         "description": "Returns true if this ability will generate magic stick charges for nearby enemies.",
         "returns": [
           "bool"
+        ],
+        "args": []
+      },
+      {
+        "kind": "function",
+        "name": "RefreshAbilityValues",
+        "available": "server",
+        "description": "Refreshes ability values, if any.",
+        "returns": [
+          "nil"
         ],
         "args": []
       },
@@ -16949,6 +16959,16 @@
       },
       {
         "kind": "function",
+        "name": "GetModifierMinAttackRange",
+        "available": "both",
+        "abstract": true,
+        "args": [],
+        "returns": [
+          "nil"
+        ]
+      },
+      {
+        "kind": "function",
         "name": "GetModifierMinPhysicalArmor",
         "available": "both",
         "abstract": true,
@@ -19304,6 +19324,16 @@
       },
       {
         "kind": "function",
+        "name": "OnDamageHPLossSelf",
+        "available": "both",
+        "abstract": true,
+        "args": [],
+        "returns": [
+          "nil"
+        ]
+      },
+      {
+        "kind": "function",
         "name": "OnDamagePrevented",
         "available": "both",
         "abstract": true,
@@ -20005,6 +20035,16 @@
             ]
           }
         ],
+        "returns": [
+          "nil"
+        ]
+      },
+      {
+        "kind": "function",
+        "name": "OnTreePlanted",
+        "available": "both",
+        "abstract": true,
+        "args": [],
         "returns": [
           "nil"
         ]
@@ -24745,6 +24785,15 @@
         "available": "server",
         "returns": [
           "bool"
+        ],
+        "args": []
+      },
+      {
+        "kind": "function",
+        "name": "RefreshAbilityValues",
+        "available": "server",
+        "returns": [
+          "nil"
         ],
         "args": []
       },

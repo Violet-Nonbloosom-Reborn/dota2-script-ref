@@ -5140,6 +5140,17 @@
         "description": "Get hero name by hero ID"
       },
       {
+        "name": "GetAbilityNameLocalizedForAbilityID",
+        "args": [
+          {
+            "name": "nAbilityID",
+            "type": "number"
+          }
+        ],
+        "returns": "string",
+        "description": "Get the localized version of an ability's name by ability ID"
+      },
+      {
         "name": "ConstructNumberString",
         "args": [
           {
@@ -6741,6 +6752,32 @@
           {
             "name": "cstring_1",
             "type": "string"
+          },
+          {
+            "name": "cstring_2",
+            "type": "string"
+          }
+        ],
+        "returns": "void"
+      },
+      {
+        "name": "WriteCompositionLayerJPEG",
+        "args": [
+          {
+            "name": "cstring_1",
+            "type": "string"
+          },
+          {
+            "name": "cstring_2",
+            "type": "string"
+          },
+          {
+            "name": "integer_3",
+            "type": "number"
+          },
+          {
+            "name": "integer_4",
+            "type": "number"
           }
         ],
         "returns": "void"
@@ -7811,6 +7848,32 @@
           {
             "name": "cstring_1",
             "type": "string"
+          },
+          {
+            "name": "cstring_2",
+            "type": "string"
+          }
+        ],
+        "returns": "void"
+      },
+      {
+        "name": "WriteCompositionLayerJPEG",
+        "args": [
+          {
+            "name": "cstring_1",
+            "type": "string"
+          },
+          {
+            "name": "cstring_2",
+            "type": "string"
+          },
+          {
+            "name": "integer_3",
+            "type": "number"
+          },
+          {
+            "name": "integer_4",
+            "type": "number"
           }
         ],
         "returns": "void"
@@ -8911,6 +8974,32 @@
           {
             "name": "cstring_1",
             "type": "string"
+          },
+          {
+            "name": "cstring_2",
+            "type": "string"
+          }
+        ],
+        "returns": "void"
+      },
+      {
+        "name": "WriteCompositionLayerJPEG",
+        "args": [
+          {
+            "name": "cstring_1",
+            "type": "string"
+          },
+          {
+            "name": "cstring_2",
+            "type": "string"
+          },
+          {
+            "name": "integer_3",
+            "type": "number"
+          },
+          {
+            "name": "integer_4",
+            "type": "number"
           }
         ],
         "returns": "void"
@@ -9981,6 +10070,32 @@
           {
             "name": "cstring_1",
             "type": "string"
+          },
+          {
+            "name": "cstring_2",
+            "type": "string"
+          }
+        ],
+        "returns": "void"
+      },
+      {
+        "name": "WriteCompositionLayerJPEG",
+        "args": [
+          {
+            "name": "cstring_1",
+            "type": "string"
+          },
+          {
+            "name": "cstring_2",
+            "type": "string"
+          },
+          {
+            "name": "integer_3",
+            "type": "number"
+          },
+          {
+            "name": "integer_4",
+            "type": "number"
           }
         ],
         "returns": "void"
@@ -11091,6 +11206,32 @@
           {
             "name": "cstring_1",
             "type": "string"
+          },
+          {
+            "name": "cstring_2",
+            "type": "string"
+          }
+        ],
+        "returns": "void"
+      },
+      {
+        "name": "WriteCompositionLayerJPEG",
+        "args": [
+          {
+            "name": "cstring_1",
+            "type": "string"
+          },
+          {
+            "name": "cstring_2",
+            "type": "string"
+          },
+          {
+            "name": "integer_3",
+            "type": "number"
+          },
+          {
+            "name": "integer_4",
+            "type": "number"
           }
         ],
         "returns": "void"
@@ -12181,6 +12322,32 @@
           {
             "name": "cstring_1",
             "type": "string"
+          },
+          {
+            "name": "cstring_2",
+            "type": "string"
+          }
+        ],
+        "returns": "void"
+      },
+      {
+        "name": "WriteCompositionLayerJPEG",
+        "args": [
+          {
+            "name": "cstring_1",
+            "type": "string"
+          },
+          {
+            "name": "cstring_2",
+            "type": "string"
+          },
+          {
+            "name": "integer_3",
+            "type": "number"
+          },
+          {
+            "name": "integer_4",
+            "type": "number"
           }
         ],
         "returns": "void"
@@ -13251,6 +13418,32 @@
           {
             "name": "cstring_1",
             "type": "string"
+          },
+          {
+            "name": "cstring_2",
+            "type": "string"
+          }
+        ],
+        "returns": "void"
+      },
+      {
+        "name": "WriteCompositionLayerJPEG",
+        "args": [
+          {
+            "name": "cstring_1",
+            "type": "string"
+          },
+          {
+            "name": "cstring_2",
+            "type": "string"
+          },
+          {
+            "name": "integer_3",
+            "type": "number"
+          },
+          {
+            "name": "integer_4",
+            "type": "number"
           }
         ],
         "returns": "void"
@@ -14351,6 +14544,32 @@
           {
             "name": "cstring_1",
             "type": "string"
+          },
+          {
+            "name": "cstring_2",
+            "type": "string"
+          }
+        ],
+        "returns": "void"
+      },
+      {
+        "name": "WriteCompositionLayerJPEG",
+        "args": [
+          {
+            "name": "cstring_1",
+            "type": "string"
+          },
+          {
+            "name": "cstring_2",
+            "type": "string"
+          },
+          {
+            "name": "integer_3",
+            "type": "number"
+          },
+          {
+            "name": "integer_4",
+            "type": "number"
           }
         ],
         "returns": "void"
