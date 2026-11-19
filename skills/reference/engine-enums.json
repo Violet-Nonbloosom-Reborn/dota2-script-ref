@@ -1205,7 +1205,6 @@
       "ACT_RELOAD_SMG1_LOW",
       "ACT_RELOAD_START",
       "ACT_RELOAD_SUCCEED",
-      "ACT_RESET",
       "ACT_RIDE_MANNED_GUN",
       "ACT_ROLL_LEFT",
       "ACT_ROLL_RIGHT",
@@ -1739,6 +1738,7 @@
     "name": "UnitTargetTeam",
     "members": [
       "DOTA_UNIT_TARGET_TEAM_BOTH",
+      "DOTA_UNIT_TARGET_TEAM_CUSTOM",
       "DOTA_UNIT_TARGET_TEAM_ENEMY",
       "DOTA_UNIT_TARGET_TEAM_FRIENDLY",
       "DOTA_UNIT_TARGET_TEAM_NONE"

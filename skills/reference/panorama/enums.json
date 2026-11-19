@@ -612,6 +612,10 @@
       {
         "name": "DOTA_UNIT_ORDER_SET_ITEM_MARK_FOR_SELL",
         "value": 42
+      },
+      {
+        "name": "DOTA_UNIT_ORDER_INTERACT_WITH_TARGET",
+        "value": 43
       }
     ]
   },
@@ -1458,6 +1462,10 @@
       {
         "name": "DOTA_ModifyGold_SummonKill",
         "value": 22
+      },
+      {
+        "name": "DOTA_ModifyGold_Midas",
+        "value": 23
       }
     ]
   },
@@ -5703,8 +5711,33 @@
         "description": "Method Name: `OnDamageHPLossSelf`"
       },
       {
+        "name": "MODIFIER_PROPERTY_HERO_KILL_BOUNTY_BONUS",
+        "value": 412,
+        "description": "Method Name: `GetModifierHeroKillBountyBonus`"
+      },
+      {
+        "name": "MODIFIER_PROPERTY_ATTACK_POTENCY",
+        "value": 413,
+        "description": "Method Name: `GetModifierPropertyAttackPotency`"
+      },
+      {
+        "name": "MODIFIER_PROPERTY_HEALTH_DRAIN_CONSTANT",
+        "value": 414,
+        "description": "Method Name: `GetModifierHealthDrainConstant`"
+      },
+      {
+        "name": "MODIFIER_PROPERTY_HEALTH_DRAIN_PERCENTAGE",
+        "value": 415,
+        "description": "Method Name: `GetModifierHealthDrainPercentage`"
+      },
+      {
+        "name": "MODIFIER_PROPERTY_HEALTHBAR_PIPS_FRAGILE",
+        "value": 416,
+        "description": "Method Name: `GetModifierHealthBarPipsFragile`"
+      },
+      {
         "name": "MODIFIER_FUNCTION_LAST",
-        "value": 412
+        "value": 417
       },
       {
         "name": "MODIFIER_FUNCTION_INVALID",
@@ -6388,8 +6421,24 @@
         "value": 31
       },
       {
-        "name": "DOTA_DEFAULT_UI_ELEMENT_COUNT",
+        "name": "DOTA_DEFAULT_UI_PREGAME_HERO_SELECTION",
         "value": 32
+      },
+      {
+        "name": "DOTA_DEFAULT_UI_INVENTORY_NEUTRAL_CRAFT",
+        "value": 33
+      },
+      {
+        "name": "DOTA_DEFAULT_UI_INVENTORY_NEUTRAL_SLOT",
+        "value": 34
+      },
+      {
+        "name": "DOTA_DEFAULT_UI_INVENTORY_TPSCROLL",
+        "value": 35
+      },
+      {
+        "name": "DOTA_DEFAULT_UI_ELEMENT_COUNT",
+        "value": 36
       }
     ]
   },

@@ -2301,8 +2301,24 @@
         "value": 31
       },
       {
-        "name": "DOTA_DEFAULT_UI_ELEMENT_COUNT",
+        "name": "DOTA_DEFAULT_UI_PREGAME_HERO_SELECTION",
         "value": 32
+      },
+      {
+        "name": "DOTA_DEFAULT_UI_INVENTORY_NEUTRAL_CRAFT",
+        "value": 33
+      },
+      {
+        "name": "DOTA_DEFAULT_UI_INVENTORY_NEUTRAL_SLOT",
+        "value": 34
+      },
+      {
+        "name": "DOTA_DEFAULT_UI_INVENTORY_TPSCROLL",
+        "value": 35
+      },
+      {
+        "name": "DOTA_DEFAULT_UI_ELEMENT_COUNT",
+        "value": 36
       }
     ]
   },
@@ -2444,8 +2460,24 @@
         "value": 31
       },
       {
-        "name": "DOTA_HUD_VISIBILITY_COUNT",
+        "name": "DOTA_HUD_VISIBILITY_PREGAME_HERO_SELECTION",
         "value": 32
+      },
+      {
+        "name": "DOTA_HUD_VISIBILITY_INVENTORY_NEUTRAL_CRAFT",
+        "value": 33
+      },
+      {
+        "name": "DOTA_HUD_VISIBILITY_INVENTORY_NEUTRAL_SLOT",
+        "value": 34
+      },
+      {
+        "name": "DOTA_HUD_VISIBILITY_INVENTORY_TPSCROLL",
+        "value": 35
+      },
+      {
+        "name": "DOTA_HUD_VISIBILITY_COUNT",
+        "value": 36
       }
     ]
   },
@@ -3687,6 +3719,10 @@
       {
         "name": "DOTA_UNIT_ORDER_SET_ITEM_MARK_FOR_SELL",
         "value": 42
+      },
+      {
+        "name": "DOTA_UNIT_ORDER_INTERACT_WITH_TARGET",
+        "value": 43
       }
     ]
   },
@@ -3786,6 +3822,10 @@
       {
         "name": "DOTA_ModifyGold_SummonKill",
         "value": 22
+      },
+      {
+        "name": "DOTA_ModifyGold_Midas",
+        "value": 23
       }
     ]
   },
@@ -9174,64 +9214,68 @@
         "value": 1791
       },
       {
-        "name": "ACT_DOTA_DISABLED_END",
-        "value": 1792
-      },
-      {
         "name": "ACT_DOTA_CAST3_STATUE",
-        "value": 1794
+        "value": 1793
       },
       {
         "name": "ACT_DOTA_DEFEAT_STATUE",
-        "value": 1795
+        "value": 1794
       },
       {
         "name": "ACT_DOTA_CHANNEL_STATUE",
-        "value": 1796
+        "value": 1795
       },
       {
         "name": "ACT_DOTA_CAST4_STATUE",
+        "value": 1796
+      },
+      {
+        "name": "ACT_DOTA_DISABLED_END",
         "value": 1797
       },
       {
-        "name": "ACT_DOTA_RADIANT_CREEP_HAMMER",
+        "name": "ACT_DOTA_LOADOUT_STATUE",
+        "value": 1798
+      },
+      {
+        "name": "ACT_DOTA_RUN_ALT",
         "value": 1802
       },
       {
-        "name": "ACT_DOTA_RELAX_IN",
+        "name": "ACT_DOTA_CAST5_STATUE",
         "value": 1803
       },
       {
-        "name": "ACT_DOTA_RELAX_OUT",
-        "value": 1804
-      },
-      {
-        "name": "ACT_DOTA_CAST_FENCE",
+        "name": "ACT_DOTA_RADIANT_CREEP_HAMMER",
         "value": 1805
       },
       {
-        "name": "ACT_DOTA_SPWN",
+        "name": "ACT_DOTA_RELAX_IN",
         "value": 1806
       },
       {
-        "name": "ACT_DOTA_CYCLONE",
+        "name": "ACT_DOTA_RELAX_OUT",
         "value": 1807
       },
       {
-        "name": "ACT_DOTA_IMPALE",
+        "name": "ACT_DOTA_CAST_FENCE",
         "value": 1808
       },
       {
-        "name": "ACT_DOTA_TORRENT",
+        "name": "ACT_DOTA_SPWN",
         "value": 1809
       },
       {
-        "name": "ACT_DOTA_CAST5_STATUE",
+        "name": "ACT_DOTA_VOODOO_REST",
         "value": 1810
       },
       {
-        "name": "ACT_DOTA_VOODOO_REST",
+        "name": "ACT_DOTA_CYCLONE",
         "value": 1811
+      },
+      {
+        "name": "ACT_DOTA_IMPALE",
+        "value": 1812
       }
     ]
   },
@@ -11321,8 +11365,33 @@
         "value": 411
       },
       {
-        "name": "MODIFIER_FUNCTION_LAST",
+        "name": "MODIFIER_PROPERTY_HERO_KILL_BOUNTY_BONUS",
+        "description": "Method Name: `GetModifierHeroKillBountyBonus`",
         "value": 412
+      },
+      {
+        "name": "MODIFIER_PROPERTY_ATTACK_POTENCY",
+        "description": "Method Name: `GetModifierPropertyAttackPotency`",
+        "value": 413
+      },
+      {
+        "name": "MODIFIER_PROPERTY_HEALTH_DRAIN_CONSTANT",
+        "description": "Method Name: `GetModifierHealthDrainConstant`",
+        "value": 414
+      },
+      {
+        "name": "MODIFIER_PROPERTY_HEALTH_DRAIN_PERCENTAGE",
+        "description": "Method Name: `GetModifierHealthDrainPercentage`",
+        "value": 415
+      },
+      {
+        "name": "MODIFIER_PROPERTY_HEALTHBAR_PIPS_FRAGILE",
+        "description": "Method Name: `GetModifierHealthBarPipsFragile`",
+        "value": 416
+      },
+      {
+        "name": "MODIFIER_FUNCTION_LAST",
+        "value": 417
       },
       {
         "name": "MODIFIER_FUNCTION_INVALID",
@@ -12477,18 +12546,15 @@
         "value": 1024
       },
       {
-        "name": "DMG_PREVENT_PHYSICS_FORCE",
-        "description": "Prevent a physics force.",
+        "name": "DMG_BUCKSHOT",
         "value": 2048
       },
       {
-        "name": "DMG_NEVERGIB",
-        "description": "Never creates gibs. Used by the crossbow.",
+        "name": "DMG_BLAST_SURFACE",
         "value": 4096
       },
       {
-        "name": "DMG_ALWAYSGIB",
-        "description": "Always create gibs.",
+        "name": "DMG_DISSOLVE",
         "value": 8192
       },
       {
@@ -12497,23 +12563,23 @@
         "value": 16384
       },
       {
-        "name": "DMG_PARALYZE",
-        "description": "Same as DMG_POISON.",
-        "value": 32768
-      },
-      {
-        "name": "DMG_NERVEGAS",
-        "description": "Neurotoxin damage.",
-        "value": 65536
-      },
-      {
         "name": "DMG_POISON",
         "description": "Poison damage.",
-        "value": 131072
+        "value": 32768
       },
       {
         "name": "DMG_RADIATION",
         "description": "Radiation. Will be ignored by most vehicle passengers.",
+        "value": 65536
+      },
+      {
+        "name": "DMG_DROWNRECOVER",
+        "description": "Damage applied to the player to restore health after drowning.",
+        "value": 131072
+      },
+      {
+        "name": "DMG_ACID",
+        "description": "Toxic chemicals or acid burns.",
         "value": 262144
       }
     ],

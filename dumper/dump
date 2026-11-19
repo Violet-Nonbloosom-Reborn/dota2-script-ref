@@ -1,13 +1,13 @@
-ClientVersion=6955
-ServerVersion=6955
+ClientVersion=6980
+ServerVersion=6980
 ProductName=dota2_workshop
 appID=570
 ServerAppID=373310
 CustomGameServerAppID=471280
 ToolsAppID=316570
-SourceRevision=11107095
-VersionDate=Oct 08 2026
-VersionTime=17:16:08
+SourceRevision=11256062
+VersionDate=Nov 18 2026
+VersionTime=16:44:19
 $> dump_panorama_css_properties
 === align ===
 &lt;Needs a description&gt;
@@ -3059,10 +3059,6 @@ $> cl_panorama_script_help_2
 | GetHeroNameForHeroID
 | <code>GameUI.GetHeroNameForHeroID( integer nHeroID )</code>
 | Get hero name by hero ID
-|- 
-| GetAbilityNameLocalizedForAbilityID
-| <code>GameUI.GetAbilityNameLocalizedForAbilityID( integer nAbilityID )</code>
-| Get the localized version of an ability's name by ability ID
 |- 
 | ConstructNumberString
 | <code>GameUI.ConstructNumberString( js_raw_args args )</code>
@@ -6170,554 +6166,6 @@ $> cl_panorama_script_help_2
 |}
 
 
-=== DOTAScenePanel ===
-{| class="standard-table" style="width: 100%;"
-! Function
-! Signature
-! Description
-|- 
-| visible
-| <code>DOTAScenePanel.visible( boolean boolean_1 )</code>
-| 
-|- 
-| enabled
-| <code>DOTAScenePanel.enabled( boolean boolean_1 )</code>
-| 
-|- 
-| checked
-| <code>DOTAScenePanel.checked( boolean boolean_1 )</code>
-| 
-|- 
-| defaultfocus
-| <code>DOTAScenePanel.defaultfocus( cstring cstring_1 )</code>
-| 
-|- 
-| inputnamespace
-| <code>DOTAScenePanel.inputnamespace( cstring cstring_1 )</code>
-| 
-|- 
-| hittest
-| <code>DOTAScenePanel.hittest( boolean boolean_1 )</code>
-| 
-|- 
-| hittestchildren
-| <code>DOTAScenePanel.hittestchildren( boolean boolean_1 )</code>
-| 
-|- 
-| tabindex
-| <code>DOTAScenePanel.tabindex( float float_1 )</code>
-| 
-|- 
-| selectionpos_x
-| <code>DOTAScenePanel.selectionpos_x( float float_1 )</code>
-| 
-|- 
-| selectionpos_y
-| <code>DOTAScenePanel.selectionpos_y( float float_1 )</code>
-| 
-|- 
-| type
-| <code>DOTAScenePanel.type()</code>
-| 
-|- 
-| id
-| <code>DOTAScenePanel.id()</code>
-| 
-|- 
-| layoutfile
-| <code>DOTAScenePanel.layoutfile()</code>
-| 
-|- 
-| contentwidth
-| <code>DOTAScenePanel.contentwidth()</code>
-| 
-|- 
-| contentheight
-| <code>DOTAScenePanel.contentheight()</code>
-| 
-|- 
-| desiredlayoutwidth
-| <code>DOTAScenePanel.desiredlayoutwidth()</code>
-| 
-|- 
-| desiredlayoutheight
-| <code>DOTAScenePanel.desiredlayoutheight()</code>
-| 
-|- 
-| actuallayoutwidth
-| <code>DOTAScenePanel.actuallayoutwidth()</code>
-| 
-|- 
-| actuallayoutheight
-| <code>DOTAScenePanel.actuallayoutheight()</code>
-| 
-|- 
-| actualxoffset
-| <code>DOTAScenePanel.actualxoffset()</code>
-| 
-|- 
-| actualyoffset
-| <code>DOTAScenePanel.actualyoffset()</code>
-| 
-|- 
-| scrolloffset_y
-| <code>DOTAScenePanel.scrolloffset_y()</code>
-| 
-|- 
-| scrolloffset_x
-| <code>DOTAScenePanel.scrolloffset_x()</code>
-| 
-|- 
-| actualuiscale_y
-| <code>DOTAScenePanel.actualuiscale_y()</code>
-| 
-|- 
-| actualuiscale_x
-| <code>DOTAScenePanel.actualuiscale_x()</code>
-| 
-|- 
-| style
-| <code>DOTAScenePanel.style()</code>
-| 
-|- 
-| AddClass
-| <code>DOTAScenePanel.AddClass( cstring cstring_1 )</code>
-| 
-|- 
-| AddClasses
-| <code>DOTAScenePanel.AddClasses( unknown_variant_type unknown_variant_type_1 )</code>
-| 
-|- 
-| RemoveClass
-| <code>DOTAScenePanel.RemoveClass( cstring cstring_1 )</code>
-| 
-|- 
-| RemoveClasses
-| <code>DOTAScenePanel.RemoveClasses( unknown_variant_type unknown_variant_type_1 )</code>
-| 
-|- 
-| BHasClass
-| <code>DOTAScenePanel.BHasClass( cstring cstring_1 )</code>
-| 
-|- 
-| BAscendantHasClass
-| <code>DOTAScenePanel.BAscendantHasClass( cstring cstring_1 )</code>
-| 
-|- 
-| SetHasClass
-| <code>DOTAScenePanel.SetHasClass( cstring cstring_1, boolean boolean_2 )</code>
-| 
-|- 
-| ToggleClass
-| <code>DOTAScenePanel.ToggleClass( cstring cstring_1 )</code>
-| 
-|- 
-| SwitchClass
-| <code>DOTAScenePanel.SwitchClass( cstring cstring_1, cstring cstring_2 )</code>
-| 
-|- 
-| TriggerClass
-| <code>DOTAScenePanel.TriggerClass( cstring cstring_1 )</code>
-| 
-|- 
-| ClearPanelEvent
-| <code>DOTAScenePanel.ClearPanelEvent( cstring cstring_1 )</code>
-| 
-|- 
-| SetDraggable
-| <code>DOTAScenePanel.SetDraggable( boolean boolean_1 )</code>
-| 
-|- 
-| IsDraggable
-| <code>DOTAScenePanel.IsDraggable()</code>
-| 
-|- 
-| IsSizeValid
-| <code>DOTAScenePanel.IsSizeValid()</code>
-| 
-|- 
-| GetChildCount
-| <code>DOTAScenePanel.GetChildCount()</code>
-| 
-|- 
-| GetChild
-| <code>DOTAScenePanel.GetChild( integer integer_1 )</code>
-| 
-|- 
-| GetChildIndex
-| <code>DOTAScenePanel.GetChildIndex( unknown_variant_type unknown_variant_type_1 )</code>
-| 
-|- 
-| Children
-| <code>DOTAScenePanel.Children()</code>
-| 
-|- 
-| FindChildrenWithClassTraverse
-| <code>DOTAScenePanel.FindChildrenWithClassTraverse( cstring cstring_1 )</code>
-| 
-|- 
-| FindChildrenWithAttributeTraverse
-| <code>DOTAScenePanel.FindChildrenWithAttributeTraverse( cstring cstring_1 )</code>
-| 
-|- 
-| GetParent
-| <code>DOTAScenePanel.GetParent()</code>
-| 
-|- 
-| SetParent
-| <code>DOTAScenePanel.SetParent( unknown_variant_type unknown_variant_type_1 )</code>
-| 
-|- 
-| FindChild
-| <code>DOTAScenePanel.FindChild( cstring cstring_1 )</code>
-| 
-|- 
-| FindChildTraverse
-| <code>DOTAScenePanel.FindChildTraverse( cstring cstring_1 )</code>
-| 
-|- 
-| FindChildInLayoutFile
-| <code>DOTAScenePanel.FindChildInLayoutFile( cstring cstring_1 )</code>
-| 
-|- 
-| FindPanelInThisOrParentLayoutFile
-| <code>DOTAScenePanel.FindPanelInThisOrParentLayoutFile( cstring cstring_1 )</code>
-| 
-|- 
-| FindAncestor
-| <code>DOTAScenePanel.FindAncestor( cstring cstring_1 )</code>
-| 
-|- 
-| RemoveAndDeleteChildren
-| <code>DOTAScenePanel.RemoveAndDeleteChildren()</code>
-| 
-|- 
-| MoveChildBefore
-| <code>DOTAScenePanel.MoveChildBefore( unknown_variant_type unknown_variant_type_1, unknown_variant_type unknown_variant_type_2 )</code>
-| 
-|- 
-| MoveChildAfter
-| <code>DOTAScenePanel.MoveChildAfter( unknown_variant_type unknown_variant_type_1, unknown_variant_type unknown_variant_type_2 )</code>
-| 
-|- 
-| GetPositionWithinWindow
-| <code>DOTAScenePanel.GetPositionWithinWindow()</code>
-| 
-|- 
-| GetPositionWithinAncestor
-| <code>DOTAScenePanel.GetPositionWithinAncestor( unknown_variant_type unknown_variant_type_1 )</code>
-| 
-|- 
-| GetPosition
-| <code>DOTAScenePanel.GetPosition( boolean boolean_1 )</code>
-| 
-|- 
-| ApplyStyles
-| <code>DOTAScenePanel.ApplyStyles( boolean boolean_1 )</code>
-| 
-|- 
-| ClearPropertyFromCode
-| <code>DOTAScenePanel.ClearPropertyFromCode( unknown_variant_type unknown_variant_type_1 )</code>
-| 
-|- 
-| DeleteAsync
-| <code>DOTAScenePanel.DeleteAsync( float float_1 )</code>
-| 
-|- 
-| BIsTransparent
-| <code>DOTAScenePanel.BIsTransparent()</code>
-| 
-|- 
-| BAcceptsInput
-| <code>DOTAScenePanel.BAcceptsInput()</code>
-| 
-|- 
-| BAcceptsFocus
-| <code>DOTAScenePanel.BAcceptsFocus()</code>
-| 
-|- 
-| SetFocus
-| <code>DOTAScenePanel.SetFocus()</code>
-| 
-|- 
-| UpdateFocusInContext
-| <code>DOTAScenePanel.UpdateFocusInContext()</code>
-| 
-|- 
-| BHasHoverStyle
-| <code>DOTAScenePanel.BHasHoverStyle()</code>
-| 
-|- 
-| SetAcceptsInput
-| <code>DOTAScenePanel.SetAcceptsInput( boolean boolean_1 )</code>
-| 
-|- 
-| SetAcceptsFocus
-| <code>DOTAScenePanel.SetAcceptsFocus( boolean boolean_1 )</code>
-| 
-|- 
-| SetDisableFocusOnMouseDown
-| <code>DOTAScenePanel.SetDisableFocusOnMouseDown( boolean boolean_1 )</code>
-| 
-|- 
-| BHasKeyFocus
-| <code>DOTAScenePanel.BHasKeyFocus()</code>
-| 
-|- 
-| SetScrollParentToFitWhenFocused
-| <code>DOTAScenePanel.SetScrollParentToFitWhenFocused( boolean boolean_1 )</code>
-| 
-|- 
-| BScrollParentToFitWhenFocused
-| <code>DOTAScenePanel.BScrollParentToFitWhenFocused()</code>
-| 
-|- 
-| IsSelected
-| <code>DOTAScenePanel.IsSelected()</code>
-| 
-|- 
-| BHasDescendantKeyFocus
-| <code>DOTAScenePanel.BHasDescendantKeyFocus()</code>
-| 
-|- 
-| BLoadLayout
-| <code>DOTAScenePanel.BLoadLayout( cstring cstring_1, boolean boolean_2, boolean boolean_3 )</code>
-| 
-|- 
-| BLoadLayoutSnippet
-| <code>DOTAScenePanel.BLoadLayoutSnippet( cstring cstring_1 )</code>
-| 
-|- 
-| BHasLayoutSnippet
-| <code>DOTAScenePanel.BHasLayoutSnippet( cstring cstring_1 )</code>
-| 
-|- 
-| BGetSnippetNames
-| <code>DOTAScenePanel.BGetSnippetNames( unknown_variant_type unknown_variant_type_1 )</code>
-| 
-|- 
-| SetTopOfInputContext
-| <code>DOTAScenePanel.SetTopOfInputContext( boolean boolean_1 )</code>
-| 
-|- 
-| SetDialogVariable
-| <code>DOTAScenePanel.SetDialogVariable( cstring cstring_1, cstring cstring_2 )</code>
-| 
-|- 
-| SetDialogVariableInt
-| <code>DOTAScenePanel.SetDialogVariableInt( cstring cstring_1, integer integer_2 )</code>
-| 
-|- 
-| SetDialogVariableTime
-| <code>DOTAScenePanel.SetDialogVariableTime( cstring cstring_1, int64 int64_2 )</code>
-| 
-|- 
-| SetDialogVariableLocString
-| <code>DOTAScenePanel.SetDialogVariableLocString( cstring cstring_1, cstring cstring_2 )</code>
-| 
-|- 
-| SetDialogVariableLocStringNested
-| <code>DOTAScenePanel.SetDialogVariableLocStringNested( cstring cstring_1, cstring cstring_2 )</code>
-| 
-|- 
-| ScrollToTop
-| <code>DOTAScenePanel.ScrollToTop()</code>
-| 
-|- 
-| ScrollToBottom
-| <code>DOTAScenePanel.ScrollToBottom()</code>
-| 
-|- 
-| ScrollToLeftEdge
-| <code>DOTAScenePanel.ScrollToLeftEdge()</code>
-| 
-|- 
-| ScrollToRightEdge
-| <code>DOTAScenePanel.ScrollToRightEdge()</code>
-| 
-|- 
-| ScrollParentToMakePanelFit
-| <code>DOTAScenePanel.ScrollParentToMakePanelFit( unknown_variant_type unknown_variant_type_1, boolean boolean_2 )</code>
-| 
-|- 
-| ScrollToFitRegion
-| <code>DOTAScenePanel.ScrollToFitRegion( float float_1, float float_2, float float_3, float float_4, unknown_variant_type unknown_variant_type_5, boolean boolean_6, boolean boolean_7 )</code>
-| 
-|- 
-| BCanSeeInParentScroll
-| <code>DOTAScenePanel.BCanSeeInParentScroll()</code>
-| 
-|- 
-| PlayPanelSound
-| <code>DOTAScenePanel.PlayPanelSound( cstring cstring_1 )</code>
-| 
-|- 
-| GetAttributeInt
-| <code>DOTAScenePanel.GetAttributeInt( cstring cstring_1, integer integer_2 )</code>
-| 
-|- 
-| GetAttributeString
-| <code>DOTAScenePanel.GetAttributeString( cstring cstring_1, cstring cstring_2 )</code>
-| 
-|- 
-| GetAttributeUInt32
-| <code>DOTAScenePanel.GetAttributeUInt32( cstring cstring_1, unsigned unsigned_2 )</code>
-| 
-|- 
-| SetAttributeInt
-| <code>DOTAScenePanel.SetAttributeInt( cstring cstring_1, integer integer_2 )</code>
-| 
-|- 
-| SetAttributeString
-| <code>DOTAScenePanel.SetAttributeString( cstring cstring_1, cstring cstring_2 )</code>
-| 
-|- 
-| SetAttributeUInt32
-| <code>DOTAScenePanel.SetAttributeUInt32( cstring cstring_1, unsigned unsigned_2 )</code>
-| 
-|- 
-| SetInputNamespace
-| <code>DOTAScenePanel.SetInputNamespace( cstring cstring_1 )</code>
-| 
-|- 
-| RegisterForReadyEvents
-| <code>DOTAScenePanel.RegisterForReadyEvents( boolean boolean_1 )</code>
-| 
-|- 
-| BReadyForDisplay
-| <code>DOTAScenePanel.BReadyForDisplay()</code>
-| 
-|- 
-| SetReadyForDisplay
-| <code>DOTAScenePanel.SetReadyForDisplay( boolean boolean_1 )</code>
-| 
-|- 
-| SetPositionInPixels
-| <code>DOTAScenePanel.SetPositionInPixels( float float_1, float float_2, float float_3 )</code>
-| 
-|- 
-| SetWidthInPixels
-| <code>DOTAScenePanel.SetWidthInPixels( float float_1 )</code>
-| 
-|- 
-| SetHeightInPixels
-| <code>DOTAScenePanel.SetHeightInPixels( float float_1 )</code>
-| 
-|- 
-| Data
-| <code>DOTAScenePanel.Data( js_raw_args js_raw_args_1 )</code>
-| 
-|- 
-| debug.description
-| <code>DOTAScenePanel.debug.description( js_raw_args js_raw_args_1 )</code>
-| 
-|- 
-| SetSendScrollPositionChangedEvents
-| <code>DOTAScenePanel.SetSendScrollPositionChangedEvents( boolean boolean_1 )</code>
-| 
-|- 
-| SetCompositionLayerTextureName
-| <code>DOTAScenePanel.SetCompositionLayerTextureName( cstring cstring_1 )</code>
-| 
-|- 
-| WriteCompositionLayerPNG
-| <code>DOTAScenePanel.WriteCompositionLayerPNG( cstring cstring_1, cstring cstring_2 )</code>
-| 
-|- 
-| WriteCompositionLayerJPEG
-| <code>DOTAScenePanel.WriteCompositionLayerJPEG( cstring cstring_1, cstring cstring_2, integer integer_3, integer integer_4 )</code>
-| 
-|- 
-| FireEntityInput
-| <code>DOTAScenePanel.FireEntityInput( js_raw_args js_raw_args_1 )</code>
-| 
-|- 
-| PlayEntitySoundEvent
-| <code>DOTAScenePanel.PlayEntitySoundEvent( cstring cstring_1, cstring cstring_2 )</code>
-| 
-|- 
-| SetUnit
-| <code>DOTAScenePanel.SetUnit( cstring cstring_1, cstring cstring_2, boolean boolean_3 )</code>
-| 
-|- 
-| GetPanoramaSurfacePanel
-| <code>DOTAScenePanel.GetPanoramaSurfacePanel()</code>
-| 
-|- 
-| SetRotateParams
-| <code>DOTAScenePanel.SetRotateParams( float float_1, float float_2, float float_3, float float_4 )</code>
-| 
-|- 
-| ReloadScene
-| <code>DOTAScenePanel.ReloadScene()</code>
-| 
-|- 
-| ClearScene
-| <code>DOTAScenePanel.ClearScene( boolean boolean_1 )</code>
-| 
-|- 
-| SpawnHeroInScenePanelByPlayerSlot
-| <code>DOTAScenePanel.SpawnHeroInScenePanelByPlayerSlot( cstring cstring_1, unknown_variant_type unknown_variant_type_2, cstring cstring_3 )</code>
-| 
-|- 
-| SpawnHeroInScenePanelByHeroId
-| <code>DOTAScenePanel.SpawnHeroInScenePanelByHeroId( unknown_variant_type unknown_variant_type_1, cstring cstring_2, cstring cstring_3 )</code>
-| 
-|- 
-| SetScenePanelToPlayerHero
-| <code>DOTAScenePanel.SetScenePanelToPlayerHero( cstring cstring_1, unknown_variant_type unknown_variant_type_2 )</code>
-| 
-|- 
-| SetScenePanelToLocalHero
-| <code>DOTAScenePanel.SetScenePanelToLocalHero( unknown_variant_type unknown_variant_type_1 )</code>
-| 
-|- 
-| ReplaceEconItemSlot
-| <code>DOTAScenePanel.ReplaceEconItemSlot( integer integer_1, integer integer_2, integer integer_3 )</code>
-| 
-|- 
-| SetPostProcessFade
-| <code>DOTAScenePanel.SetPostProcessFade( float float_1 )</code>
-| 
-|- 
-| SetCustomPostProcessMaterial
-| <code>DOTAScenePanel.SetCustomPostProcessMaterial( cstring cstring_1 )</code>
-| 
-|- 
-| SetCustomSpecialPostEffectMaterial
-| <code>DOTAScenePanel.SetCustomSpecialPostEffectMaterial( cstring cstring_1 )</code>
-| 
-|- 
-| SpawnHeroInScenePanelByPlayerSlotWithFullBodyView
-| <code>DOTAScenePanel.SpawnHeroInScenePanelByPlayerSlotWithFullBodyView( cstring cstring_1, unknown_variant_type unknown_variant_type_2 )</code>
-| 
-|- 
-| LerpToCameraEntity
-| <code>DOTAScenePanel.LerpToCameraEntity( cstring cstring_1, float float_2 )</code>
-| 
-|- 
-| SetMapName
-| <code>DOTAScenePanel.SetMapName( cstring cstring_1 )</code>
-| 
-|- 
-| SetPanelEvent
-| <code>DOTAScenePanel.SetPanelEvent( js_raw_args js_raw_args_1 )</code>
-| 
-|- 
-| RunScriptInPanelContext
-| <code>DOTAScenePanel.RunScriptInPanelContext( js_raw_args js_raw_args_1 )</code>
-| 
-|- 
-| rememberchildfocus
-| <code>DOTAScenePanel.rememberchildfocus( boolean boolean_1 )</code>
-| 
-|- 
-| paneltype
-| <code>DOTAScenePanel.paneltype()</code>
-| 
-|}
-
-
 === DOTAAvatarImage ===
 {| class="standard-table" style="width: 100%;"
 ! Function
@@ -8311,6 +7759,10 @@ $> cl_panorama_script_help_2
 | dotaunitorder_t.DOTA_UNIT_ORDER_SET_ITEM_MARK_FOR_SELL
 | 42
 | 
+|-
+| dotaunitorder_t.DOTA_UNIT_ORDER_INTERACT_WITH_TARGET
+| 43
+| 
 |}
 
 === DOTA_OVERHEAD_ALERT ===
@@ -9168,6 +8620,10 @@ $> cl_panorama_script_help_2
 |-
 | EDOTA_ModifyGold_Reason.DOTA_ModifyGold_SummonKill
 | 22
+| 
+|-
+| EDOTA_ModifyGold_Reason.DOTA_ModifyGold_Midas
+| 23
 | 
 |}
 
@@ -13036,8 +12492,28 @@ $> cl_panorama_script_help_2
 | 411
 | OnDamageHPLossSelf
 |-
-| modifierfunction.MODIFIER_FUNCTION_LAST
+| modifierfunction.MODIFIER_PROPERTY_HERO_KILL_BOUNTY_BONUS
 | 412
+| GetModifierHeroKillBountyBonus
+|-
+| modifierfunction.MODIFIER_PROPERTY_ATTACK_POTENCY
+| 413
+| GetModifierPropertyAttackPotency
+|-
+| modifierfunction.MODIFIER_PROPERTY_HEALTH_DRAIN_CONSTANT
+| 414
+| GetModifierHealthDrainConstant
+|-
+| modifierfunction.MODIFIER_PROPERTY_HEALTH_DRAIN_PERCENTAGE
+| 415
+| GetModifierHealthDrainPercentage
+|-
+| modifierfunction.MODIFIER_PROPERTY_HEALTHBAR_PIPS_FRAGILE
+| 416
+| GetModifierHealthBarPipsFragile
+|-
+| modifierfunction.MODIFIER_FUNCTION_LAST
+| 417
 | 
 |-
 | modifierfunction.MODIFIER_FUNCTION_INVALID
@@ -13739,8 +13215,24 @@ $> cl_panorama_script_help_2
 | 31
 | 
 |-
-| DotaDefaultUIElement_t.DOTA_DEFAULT_UI_ELEMENT_COUNT
+| DotaDefaultUIElement_t.DOTA_DEFAULT_UI_PREGAME_HERO_SELECTION
 | 32
+| 
+|-
+| DotaDefaultUIElement_t.DOTA_DEFAULT_UI_INVENTORY_NEUTRAL_CRAFT
+| 33
+| 
+|-
+| DotaDefaultUIElement_t.DOTA_DEFAULT_UI_INVENTORY_NEUTRAL_SLOT
+| 34
+| 
+|-
+| DotaDefaultUIElement_t.DOTA_DEFAULT_UI_INVENTORY_TPSCROLL
+| 35
+| 
+|-
+| DotaDefaultUIElement_t.DOTA_DEFAULT_UI_ELEMENT_COUNT
+| 36
 | 
 |}
 
@@ -23341,12 +22833,20 @@ Initializing script VM...
     "value":4
   },{
     "kind":"constant",
-    "name":"DMG_ALWAYSGIB",
-    "value":8192
+    "name":"DMG_ACID",
+    "value":262144
   },{
     "kind":"constant",
     "name":"DMG_BLAST",
     "value":64
+  },{
+    "kind":"constant",
+    "name":"DMG_BLAST_SURFACE",
+    "value":4096
+  },{
+    "kind":"constant",
+    "name":"DMG_BUCKSHOT",
+    "value":2048
   },{
     "kind":"constant",
     "name":"DMG_BULLET",
@@ -23365,8 +22865,16 @@ Initializing script VM...
     "value":1
   },{
     "kind":"constant",
+    "name":"DMG_DISSOLVE",
+    "value":8192
+  },{
+    "kind":"constant",
     "name":"DMG_DROWN",
     "value":16384
+  },{
+    "kind":"constant",
+    "name":"DMG_DROWNRECOVER",
+    "value":131072
   },{
     "kind":"constant",
     "name":"DMG_ENERGYBEAM",
@@ -23381,28 +22889,12 @@ Initializing script VM...
     "value":0
   },{
     "kind":"constant",
-    "name":"DMG_NERVEGAS",
-    "value":65536
-  },{
-    "kind":"constant",
-    "name":"DMG_NEVERGIB",
-    "value":4096
-  },{
-    "kind":"constant",
-    "name":"DMG_PARALYZE",
+    "name":"DMG_POISON",
     "value":32768
   },{
     "kind":"constant",
-    "name":"DMG_POISON",
-    "value":131072
-  },{
-    "kind":"constant",
-    "name":"DMG_PREVENT_PHYSICS_FORCE",
-    "value":2048
-  },{
-    "kind":"constant",
     "name":"DMG_RADIATION",
-    "value":262144
+    "value":65536
   },{
     "kind":"constant",
     "name":"DMG_SHOCK",
@@ -24088,7 +23580,7 @@ Initializing script VM...
     "enum":"DotaDefaultUIElement_t",
     "kind":"constant",
     "name":"DOTA_DEFAULT_UI_ELEMENT_COUNT",
-    "value":32
+    "value":36
   },{
     "enum":"DotaDefaultUIElement_t",
     "kind":"constant",
@@ -24152,6 +23644,16 @@ Initializing script VM...
   },{
     "enum":"DotaDefaultUIElement_t",
     "kind":"constant",
+    "name":"DOTA_DEFAULT_UI_INVENTORY_NEUTRAL_CRAFT",
+    "value":33
+  },{
+    "enum":"DotaDefaultUIElement_t",
+    "kind":"constant",
+    "name":"DOTA_DEFAULT_UI_INVENTORY_NEUTRAL_SLOT",
+    "value":34
+  },{
+    "enum":"DotaDefaultUIElement_t",
+    "kind":"constant",
     "name":"DOTA_DEFAULT_UI_INVENTORY_PANEL",
     "value":5
   },{
@@ -24172,8 +23674,18 @@ Initializing script VM...
   },{
     "enum":"DotaDefaultUIElement_t",
     "kind":"constant",
+    "name":"DOTA_DEFAULT_UI_INVENTORY_TPSCROLL",
+    "value":35
+  },{
+    "enum":"DotaDefaultUIElement_t",
+    "kind":"constant",
     "name":"DOTA_DEFAULT_UI_KILLCAM",
     "value":27
+  },{
+    "enum":"DotaDefaultUIElement_t",
+    "kind":"constant",
+    "name":"DOTA_DEFAULT_UI_PREGAME_HERO_SELECTION",
+    "value":32
   },{
     "enum":"DotaDefaultUIElement_t",
     "kind":"constant",
@@ -24698,7 +24210,7 @@ Initializing script VM...
     "enum":"DOTAHUDVisibility_t",
     "kind":"constant",
     "name":"DOTA_HUD_VISIBILITY_COUNT",
-    "value":32
+    "value":36
   },{
     "enum":"DOTAHUDVisibility_t",
     "kind":"constant",
@@ -24757,6 +24269,16 @@ Initializing script VM...
   },{
     "enum":"DOTAHUDVisibility_t",
     "kind":"constant",
+    "name":"DOTA_HUD_VISIBILITY_INVENTORY_NEUTRAL_CRAFT",
+    "value":33
+  },{
+    "enum":"DOTAHUDVisibility_t",
+    "kind":"constant",
+    "name":"DOTA_HUD_VISIBILITY_INVENTORY_NEUTRAL_SLOT",
+    "value":34
+  },{
+    "enum":"DOTAHUDVisibility_t",
+    "kind":"constant",
     "name":"DOTA_HUD_VISIBILITY_INVENTORY_PANEL",
     "value":5
   },{
@@ -24777,8 +24299,18 @@ Initializing script VM...
   },{
     "enum":"DOTAHUDVisibility_t",
     "kind":"constant",
+    "name":"DOTA_HUD_VISIBILITY_INVENTORY_TPSCROLL",
+    "value":35
+  },{
+    "enum":"DOTAHUDVisibility_t",
+    "kind":"constant",
     "name":"DOTA_HUD_VISIBILITY_KILLCAM",
     "value":27
+  },{
+    "enum":"DOTAHUDVisibility_t",
+    "kind":"constant",
+    "name":"DOTA_HUD_VISIBILITY_PREGAME_HERO_SELECTION",
+    "value":32
   },{
     "enum":"DOTAHUDVisibility_t",
     "kind":"constant",
@@ -26406,6 +25938,11 @@ Initializing script VM...
   },{
     "enum":"EDOTA_ModifyGold_Reason",
     "kind":"constant",
+    "name":"DOTA_ModifyGold_Midas",
+    "value":23
+  },{
+    "enum":"EDOTA_ModifyGold_Reason",
+    "kind":"constant",
     "name":"DOTA_ModifyGold_NeutralKill",
     "value":14
   },{
@@ -27514,6 +27051,10 @@ Initializing script VM...
     "value":10
   },{
     "kind":"constant",
+    "name":"DOTA_UNIT_ORDER_INTERACT_WITH_TARGET",
+    "value":43
+  },{
+    "kind":"constant",
     "name":"DOTA_UNIT_ORDER_MOVE_ITEM",
     "value":19
   },{
@@ -28483,7 +28024,7 @@ Initializing script VM...
     "enum":"modifierfunction",
     "kind":"constant",
     "name":"MODIFIER_FUNCTION_LAST",
-    "value":412
+    "value":417
   },{
     "enum":"modifierpriority",
     "kind":"constant",
@@ -28635,6 +28176,12 @@ Initializing script VM...
     "kind":"constant",
     "name":"MODIFIER_PROPERTY_ATTACK_POINT_CONSTANT",
     "value":41
+  },{
+    "description":"GetModifierPropertyAttackPotency",
+    "enum":"modifierfunction",
+    "kind":"constant",
+    "name":"MODIFIER_PROPERTY_ATTACK_POTENCY",
+    "value":413
   },{
     "description":"GetModifierAttackRangeOverride",
     "enum":"modifierfunction",
@@ -29211,6 +28758,12 @@ Initializing script VM...
     "name":"MODIFIER_PROPERTY_HEALTHBAR_PIPS",
     "value":296
   },{
+    "description":"GetModifierHealthBarPipsFragile",
+    "enum":"modifierfunction",
+    "kind":"constant",
+    "name":"MODIFIER_PROPERTY_HEALTHBAR_PIPS_FRAGILE",
+    "value":416
+  },{
     "description":"GetModifierPercentageHealthcost",
     "enum":"modifierfunction",
     "kind":"constant",
@@ -29234,6 +28787,18 @@ Initializing script VM...
     "kind":"constant",
     "name":"MODIFIER_PROPERTY_HEALTH_BONUS",
     "value":96
+  },{
+    "description":"GetModifierHealthDrainConstant",
+    "enum":"modifierfunction",
+    "kind":"constant",
+    "name":"MODIFIER_PROPERTY_HEALTH_DRAIN_CONSTANT",
+    "value":414
+  },{
+    "description":"GetModifierHealthDrainPercentage",
+    "enum":"modifierfunction",
+    "kind":"constant",
+    "name":"MODIFIER_PROPERTY_HEALTH_DRAIN_PERCENTAGE",
+    "value":415
   },{
     "description":"GetModifierConstantHealthRegen",
     "enum":"modifierfunction",
@@ -29282,6 +28847,12 @@ Initializing script VM...
     "kind":"constant",
     "name":"MODIFIER_PROPERTY_HEROLEVELSCALE",
     "value":401
+  },{
+    "description":"GetModifierHeroKillBountyBonus",
+    "enum":"modifierfunction",
+    "kind":"constant",
+    "name":"MODIFIER_PROPERTY_HERO_KILL_BOUNTY_BONUS",
+    "value":412
   },{
     "description":"GetModifierHPRegenAmplify_Percentage",
     "enum":"modifierfunction",
@@ -33819,6 +33390,14 @@ Initializing script VM...
         "returns":"void"
       },{
         "args":[{
+            "name":"iMaxCharges",
+            "type":"int"
+          }],
+        "description":"Set a custom max charges for team Glyph ability.",
+        "name":"SetCustomGlyphMaxCharges",
+        "returns":"void"
+      },{
+        "args":[{
             "type":"int"
           }],
         "description":"Allows definition of the max level heroes can achieve (default is 25).",
@@ -37317,6 +36896,14 @@ Initializing script VM...
         "name":"InterruptMotionControllers",
         "returns":"void"
       },{
+        "args":[{
+            "name":"iIndex",
+            "type":"int"
+          }],
+        "description":"Returns true if the ability slot at the given index is reserved.",
+        "name":"IsAbilitySlotReserved",
+        "returns":"bool"
+      },{
         "args":[],
         "description":"Is this unit alive?",
         "name":"IsAlive",
@@ -37961,6 +37548,14 @@ Initializing script VM...
         "returns":"void"
       },{
         "args":[{
+            "name":"iIndex",
+            "type":"int"
+          }],
+        "description":"Clears the ability slot at the given index without deleting the ability. Also removes any slot reservation.",
+        "name":"RemoveAbilityFromIndex",
+        "returns":"void"
+      },{
+        "args":[{
             "name":"pszAbilityName",
             "type":"string"
           }],
@@ -38044,6 +37639,14 @@ Initializing script VM...
             "type":"handle"
           }],
         "name":"RemoveVerticalMotionController",
+        "returns":"void"
+      },{
+        "args":[{
+            "name":"iIndex",
+            "type":"int"
+          }],
+        "description":"Reserved slots hold no ability and AddAbility won't fill it. This used to be represented with the 'generic_hidden' ability.",
+        "name":"ReserveAbilitySlot",
         "returns":"void"
       },{
         "args":[],
@@ -41219,14 +40822,6 @@ Initializing script VM...
             "name":"nPlayerID",
             "type":"int"
           }],
-        "description":"(nPlayerID)",
-        "name":"GetEventGameUpgrades",
-        "returns":"handle"
-      },{
-        "args":[{
-            "name":"nPlayerID",
-            "type":"int"
-          }],
         "name":"GetEventPointsForPlayerID",
         "returns":"unsigned"
       },{
@@ -43858,58 +43453,6 @@ Initializing script VM...
         "returns":"void"
       }],
     "name":"CSceneEntity"
-  },{
-    "kind":"class",
-    "members":[{
-        "args":[{
-            "type":"handle"
-          }],
-        "description":"Send a HTTP request.",
-        "name":"Send",
-        "returns":"bool"
-      },{
-        "args":[{
-            "type":"unsigned"
-          }],
-        "description":"Set the total timeout on the request.",
-        "name":"SetHTTPRequestAbsoluteTimeoutMS",
-        "returns":"bool"
-      },{
-        "args":[{
-            "type":"string"
-          },{
-            "type":"string"
-          }],
-        "description":"Set a POST or GET parameter on the request.",
-        "name":"SetHTTPRequestGetOrPostParameter",
-        "returns":"bool"
-      },{
-        "args":[{
-            "type":"string"
-          },{
-            "type":"string"
-          }],
-        "description":"Set a header value on the request.",
-        "name":"SetHTTPRequestHeaderValue",
-        "returns":"bool"
-      },{
-        "args":[{
-            "type":"unsigned"
-          }],
-        "description":"Set the network timeout on the request - this timer is reset when any data is received.",
-        "name":"SetHTTPRequestNetworkActivityTimeout",
-        "returns":"bool"
-      },{
-        "args":[{
-            "type":"string"
-          },{
-            "type":"string"
-          }],
-        "description":"Set the literal body of a post - invalid after setting a post parameter.",
-        "name":"SetHTTPRequestRawPostBody",
-        "returns":"bool"
-      }],
-    "name":"CScriptHTTPRequest"
   },{
     "instance":"HeroList",
     "kind":"class",
@@ -46649,15 +46192,15 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST3_STATUE",
-    "value":1794
+    "value":1793
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST4_STATUE",
-    "value":1797
+    "value":1796
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST5_STATUE",
-    "value":1810
+    "value":1803
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST_ABILITY_1",
@@ -46773,7 +46316,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST_FENCE",
-    "value":1805
+    "value":1808
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST_FORGE_SPIRIT",
@@ -46893,7 +46436,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CHANNEL_STATUE",
-    "value":1796
+    "value":1795
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CHILLING_TOUCH",
@@ -46933,7 +46476,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CYCLONE",
-    "value":1807
+    "value":1811
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DAGON",
@@ -46953,7 +46496,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DEFEAT_STATUE",
-    "value":1795
+    "value":1794
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DIE",
@@ -46969,7 +46512,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DISABLED_END",
-    "value":1792
+    "value":1797
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DP_SPIRIT_SIPHON",
@@ -47109,7 +46652,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_IMPALE",
-    "value":1808
+    "value":1812
   },{
     "kind":"constant",
     "name":"ACT_DOTA_INTRO",
@@ -47230,6 +46773,10 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "kind":"constant",
     "name":"ACT_DOTA_LOADOUT_RARE",
     "value":1683
+  },{
+    "kind":"constant",
+    "name":"ACT_DOTA_LOADOUT_STATUE",
+    "value":1798
   },{
     "kind":"constant",
     "name":"ACT_DOTA_LOOK_AROUND",
@@ -47373,7 +46920,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RADIANT_CREEP_HAMMER",
-    "value":1802
+    "value":1805
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RATTLETRAP_BATTERYASSAULT",
@@ -47413,7 +46960,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_IN",
-    "value":1803
+    "value":1806
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_LOOP",
@@ -47425,7 +46972,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_OUT",
-    "value":1804
+    "value":1807
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_START",
@@ -47442,6 +46989,10 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "kind":"constant",
     "name":"ACT_DOTA_RUN",
     "value":1502
+  },{
+    "kind":"constant",
+    "name":"ACT_DOTA_RUN_ALT",
+    "value":1802
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RUN_RARE",
@@ -47529,7 +47080,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_SPWN",
-    "value":1806
+    "value":1809
   },{
     "kind":"constant",
     "name":"ACT_DOTA_STARTLE",
@@ -47632,10 +47183,6 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "value":1557
   },{
     "kind":"constant",
-    "name":"ACT_DOTA_TORRENT",
-    "value":1809
-  },{
-    "kind":"constant",
     "name":"ACT_DOTA_TRANSITION",
     "value":1731
   },{
@@ -47697,7 +47244,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_VOODOO_REST",
-    "value":1811
+    "value":1810
   },{
     "kind":"constant",
     "name":"ACT_DOTA_WAIT_IDLE",
@@ -51588,12 +51135,20 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "value":1
   },{
     "kind":"constant",
-    "name":"DMG_ALWAYSGIB",
-    "value":8192
+    "name":"DMG_ACID",
+    "value":262144
   },{
     "kind":"constant",
     "name":"DMG_BLAST",
     "value":64
+  },{
+    "kind":"constant",
+    "name":"DMG_BLAST_SURFACE",
+    "value":4096
+  },{
+    "kind":"constant",
+    "name":"DMG_BUCKSHOT",
+    "value":2048
   },{
     "kind":"constant",
     "name":"DMG_BULLET",
@@ -51612,8 +51167,16 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "value":1
   },{
     "kind":"constant",
+    "name":"DMG_DISSOLVE",
+    "value":8192
+  },{
+    "kind":"constant",
     "name":"DMG_DROWN",
     "value":16384
+  },{
+    "kind":"constant",
+    "name":"DMG_DROWNRECOVER",
+    "value":131072
   },{
     "kind":"constant",
     "name":"DMG_ENERGYBEAM",
@@ -51628,28 +51191,12 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "value":0
   },{
     "kind":"constant",
-    "name":"DMG_NERVEGAS",
-    "value":65536
-  },{
-    "kind":"constant",
-    "name":"DMG_NEVERGIB",
-    "value":4096
-  },{
-    "kind":"constant",
-    "name":"DMG_PARALYZE",
+    "name":"DMG_POISON",
     "value":32768
   },{
     "kind":"constant",
-    "name":"DMG_POISON",
-    "value":131072
-  },{
-    "kind":"constant",
-    "name":"DMG_PREVENT_PHYSICS_FORCE",
-    "value":2048
-  },{
-    "kind":"constant",
     "name":"DMG_RADIATION",
-    "value":262144
+    "value":65536
   },{
     "kind":"constant",
     "name":"DMG_SHOCK",
@@ -54740,7 +54287,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "enum":"modifierfunction",
     "kind":"constant",
     "name":"MODIFIER_FUNCTION_LAST",
-    "value":412
+    "value":417
   },{
     "enum":"modifierpriority",
     "kind":"constant",
@@ -54892,6 +54439,12 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "kind":"constant",
     "name":"MODIFIER_PROPERTY_ATTACK_POINT_CONSTANT",
     "value":41
+  },{
+    "description":"GetModifierPropertyAttackPotency",
+    "enum":"modifierfunction",
+    "kind":"constant",
+    "name":"MODIFIER_PROPERTY_ATTACK_POTENCY",
+    "value":413
   },{
     "description":"GetModifierAttackRangeOverride",
     "enum":"modifierfunction",
@@ -55468,6 +55021,12 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "name":"MODIFIER_PROPERTY_HEALTHBAR_PIPS",
     "value":296
   },{
+    "description":"GetModifierHealthBarPipsFragile",
+    "enum":"modifierfunction",
+    "kind":"constant",
+    "name":"MODIFIER_PROPERTY_HEALTHBAR_PIPS_FRAGILE",
+    "value":416
+  },{
     "description":"GetModifierPercentageHealthcost",
     "enum":"modifierfunction",
     "kind":"constant",
@@ -55491,6 +55050,18 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "kind":"constant",
     "name":"MODIFIER_PROPERTY_HEALTH_BONUS",
     "value":96
+  },{
+    "description":"GetModifierHealthDrainConstant",
+    "enum":"modifierfunction",
+    "kind":"constant",
+    "name":"MODIFIER_PROPERTY_HEALTH_DRAIN_CONSTANT",
+    "value":414
+  },{
+    "description":"GetModifierHealthDrainPercentage",
+    "enum":"modifierfunction",
+    "kind":"constant",
+    "name":"MODIFIER_PROPERTY_HEALTH_DRAIN_PERCENTAGE",
+    "value":415
   },{
     "description":"GetModifierConstantHealthRegen",
     "enum":"modifierfunction",
@@ -55539,6 +55110,12 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "kind":"constant",
     "name":"MODIFIER_PROPERTY_HEROLEVELSCALE",
     "value":401
+  },{
+    "description":"GetModifierHeroKillBountyBonus",
+    "enum":"modifierfunction",
+    "kind":"constant",
+    "name":"MODIFIER_PROPERTY_HERO_KILL_BOUNTY_BONUS",
+    "value":412
   },{
     "description":"GetModifierHPRegenAmplify_Percentage",
     "enum":"modifierfunction",
@@ -57376,7 +56953,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"battlemaiden_debut_truncated",
-    "value":1793
+    "value":1792
   },{
     "enum":"DOTACustomCameraEventFlags_t",
     "kind":"constant",
@@ -57445,19 +57022,19 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"muerta_debut_satyr_a",
-    "value":1798
-  },{
-    "kind":"constant",
-    "name":"muerta_debut_satyr_b",
     "value":1799
   },{
     "kind":"constant",
-    "name":"muerta_debut_satyr_c",
+    "name":"muerta_debut_satyr_b",
     "value":1800
   },{
     "kind":"constant",
-    "name":"radiant_melee_mars_shieldbash",
+    "name":"muerta_debut_satyr_c",
     "value":1801
+  },{
+    "kind":"constant",
+    "name":"radiant_melee_mars_shieldbash",
+    "value":1804
   },{
     "extend":"C_BaseModelEntity",
     "kind":"class",
@@ -58985,58 +58562,6 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
         "returns":"void"
       }],
     "name":"CPointTemplate"
-  },{
-    "kind":"class",
-    "members":[{
-        "args":[{
-            "type":"handle"
-          }],
-        "description":"Send a HTTP request.",
-        "name":"Send",
-        "returns":"bool"
-      },{
-        "args":[{
-            "type":"unsigned"
-          }],
-        "description":"Set the total timeout on the request.",
-        "name":"SetHTTPRequestAbsoluteTimeoutMS",
-        "returns":"bool"
-      },{
-        "args":[{
-            "type":"string"
-          },{
-            "type":"string"
-          }],
-        "description":"Set a POST or GET parameter on the request.",
-        "name":"SetHTTPRequestGetOrPostParameter",
-        "returns":"bool"
-      },{
-        "args":[{
-            "type":"string"
-          },{
-            "type":"string"
-          }],
-        "description":"Set a header value on the request.",
-        "name":"SetHTTPRequestHeaderValue",
-        "returns":"bool"
-      },{
-        "args":[{
-            "type":"unsigned"
-          }],
-        "description":"Set the network timeout on the request - this timer is reset when any data is received.",
-        "name":"SetHTTPRequestNetworkActivityTimeout",
-        "returns":"bool"
-      },{
-        "args":[{
-            "type":"string"
-          },{
-            "type":"string"
-          }],
-        "description":"Set the literal body of a post - invalid after setting a post parameter.",
-        "name":"SetHTTPRequestRawPostBody",
-        "returns":"bool"
-      }],
-    "name":"CScriptHTTPRequest"
   },{
     "kind":"class",
     "members":[{
@@ -61322,8 +60847,6 @@ interface CDOTA_PanoramaScript_GameUI
     GetHeroNameLocalizedForHeroID( nHeroID: number ): string;
     /** Get hero name by hero ID */
     GetHeroNameForHeroID( nHeroID: number ): string;
-    /** Get the localized version of an ability's name by ability ID */
-    GetAbilityNameLocalizedForAbilityID( nAbilityID: number ): string;
     /** Creates a localized version of the number */
     ConstructNumberString( args ): void;
 }
@@ -62576,6 +62099,7 @@ declare enum dotaunitorder_t
     DOTA_UNIT_ORDER_CAST_TOGGLE_ALT = 40,
     DOTA_UNIT_ORDER_CONSUME_ITEM = 41,
     DOTA_UNIT_ORDER_SET_ITEM_MARK_FOR_SELL = 42,
+    DOTA_UNIT_ORDER_INTERACT_WITH_TARGET = 43,
 }
 
 declare enum DOTA_OVERHEAD_ALERT
@@ -62821,6 +62345,7 @@ declare enum EDOTA_ModifyGold_Reason
     DOTA_ModifyGold_WardKill = 20,
     DOTA_ModifyGold_CourierKilledByThisPlayer = 21,
     DOTA_ModifyGold_SummonKill = 22,
+    DOTA_ModifyGold_Midas = 23,
 }
 
 declare enum DOTAUnitAttackCapability_t
@@ -64229,7 +63754,17 @@ declare enum modifierfunction
     MODIFIER_EVENT_ON_TREE_PLANTED = 410,
     /** OnDamageHPLossSelf */
     MODIFIER_EVENT_ON_DAMAGE_HP_LOSS_SELF = 411,
-    MODIFIER_FUNCTION_LAST = 412,
+    /** GetModifierHeroKillBountyBonus */
+    MODIFIER_PROPERTY_HERO_KILL_BOUNTY_BONUS = 412,
+    /** GetModifierPropertyAttackPotency */
+    MODIFIER_PROPERTY_ATTACK_POTENCY = 413,
+    /** GetModifierHealthDrainConstant */
+    MODIFIER_PROPERTY_HEALTH_DRAIN_CONSTANT = 414,
+    /** GetModifierHealthDrainPercentage */
+    MODIFIER_PROPERTY_HEALTH_DRAIN_PERCENTAGE = 415,
+    /** GetModifierHealthBarPipsFragile */
+    MODIFIER_PROPERTY_HEALTHBAR_PIPS_FRAGILE = 416,
+    MODIFIER_FUNCTION_LAST = 417,
     MODIFIER_FUNCTION_INVALID = 65535,
 }
 
@@ -64425,7 +63960,11 @@ declare enum DotaDefaultUIElement_t
     DOTA_DEFAULT_UI_TOP_BAR = 29,
     DOTA_DEFAULT_UI_CUSTOMUI_BEHIND_HUD_ELEMENTS = 30,
     DOTA_DEFAULT_UI_AGHANIMS_STATUS = 31,
-    DOTA_DEFAULT_UI_ELEMENT_COUNT = 32,
+    DOTA_DEFAULT_UI_PREGAME_HERO_SELECTION = 32,
+    DOTA_DEFAULT_UI_INVENTORY_NEUTRAL_CRAFT = 33,
+    DOTA_DEFAULT_UI_INVENTORY_NEUTRAL_SLOT = 34,
+    DOTA_DEFAULT_UI_INVENTORY_TPSCROLL = 35,
+    DOTA_DEFAULT_UI_ELEMENT_COUNT = 36,
 }
 
 declare enum PlayerUltimateStateOrTime_t

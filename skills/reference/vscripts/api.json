@@ -7460,6 +7460,23 @@
       },
       {
         "kind": "function",
+        "name": "IsAbilitySlotReserved",
+        "available": "server",
+        "description": "Returns true if the ability slot at the given index is reserved.",
+        "returns": [
+          "bool"
+        ],
+        "args": [
+          {
+            "name": "index",
+            "types": [
+              "int"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "function",
         "name": "IsAlive",
         "available": "server",
         "description": "Is this unit alive?",
@@ -8906,6 +8923,23 @@
       },
       {
         "kind": "function",
+        "name": "RemoveAbilityFromIndex",
+        "available": "server",
+        "description": "Clears the ability slot at the given index without deleting the ability. Also removes any slot reservation.",
+        "returns": [
+          "nil"
+        ],
+        "args": [
+          {
+            "name": "index",
+            "types": [
+              "int"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "function",
         "name": "RemoveAbilityFromIndexByName",
         "available": "server",
         "returns": [
@@ -9095,6 +9129,23 @@
             "name": "buff",
             "types": [
               "CDOTA_Buff"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "function",
+        "name": "ReserveAbilitySlot",
+        "available": "server",
+        "description": "Reserved slots hold no ability and AddAbility won't fill it. This used to be represented with the 'generic_hidden' ability.",
+        "returns": [
+          "nil"
+        ],
+        "args": [
+          {
+            "name": "index",
+            "types": [
+              "int"
             ]
           }
         ]
@@ -16461,6 +16512,16 @@
       },
       {
         "kind": "function",
+        "name": "GetModifierHealthBarPipsFragile",
+        "available": "both",
+        "abstract": true,
+        "args": [],
+        "returns": [
+          "nil"
+        ]
+      },
+      {
+        "kind": "function",
         "name": "GetModifierHealthBonus",
         "available": "both",
         "abstract": true,
@@ -16472,6 +16533,26 @@
       {
         "kind": "function",
         "name": "GetModifierHealthcostReduction_Constant",
+        "available": "both",
+        "abstract": true,
+        "args": [],
+        "returns": [
+          "nil"
+        ]
+      },
+      {
+        "kind": "function",
+        "name": "GetModifierHealthDrainConstant",
+        "available": "both",
+        "abstract": true,
+        "args": [],
+        "returns": [
+          "nil"
+        ]
+      },
+      {
+        "kind": "function",
+        "name": "GetModifierHealthDrainPercentage",
         "available": "both",
         "abstract": true,
         "args": [],
@@ -16502,6 +16583,16 @@
       {
         "kind": "function",
         "name": "GetModifierHeroFacetOverride",
+        "available": "both",
+        "abstract": true,
+        "args": [],
+        "returns": [
+          "nil"
+        ]
+      },
+      {
+        "kind": "function",
+        "name": "GetModifierHeroKillBountyBonus",
         "available": "both",
         "abstract": true,
         "args": [],
@@ -18016,6 +18107,16 @@
       {
         "kind": "function",
         "name": "GetModifierProperty_PhysicalLifesteal",
+        "available": "both",
+        "abstract": true,
+        "args": [],
+        "returns": [
+          "nil"
+        ]
+      },
+      {
+        "kind": "function",
+        "name": "GetModifierPropertyAttackPotency",
         "available": "both",
         "abstract": true,
         "args": [],
@@ -20950,23 +21051,6 @@
         "available": "server",
         "returns": [
           "int"
-        ],
-        "args": [
-          {
-            "name": "playerId",
-            "types": [
-              "PlayerID"
-            ]
-          }
-        ]
-      },
-      {
-        "kind": "function",
-        "name": "GetEventGameUpgrades",
-        "available": "server",
-        "description": "(nPlayerID).",
-        "returns": [
-          "handle"
         ],
         "args": [
           {
@@ -26516,6 +26600,23 @@
             "name": "cooldown",
             "types": [
               "float"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "function",
+        "name": "SetCustomGlyphMaxCharges",
+        "available": "server",
+        "description": "Set a custom max charges for team Glyph ability.",
+        "returns": [
+          "nil"
+        ],
+        "args": [
+          {
+            "name": "maxCharges",
+            "types": [
+              "int"
             ]
           }
         ]
@@ -33562,147 +33663,6 @@
           "int"
         ],
         "args": []
-      }
-    ]
-  },
-  {
-    "kind": "class",
-    "name": "CScriptHTTPRequest",
-    "clientName": "CScriptHTTPRequest",
-    "description": "Note: Actual `CScriptHTTPRequest` global exists only after CreateHTTPRequest is called.",
-    "members": [
-      {
-        "kind": "function",
-        "name": "Send",
-        "available": "both",
-        "description": "Send a HTTP request.",
-        "returns": [
-          "bool"
-        ],
-        "args": [
-          {
-            "name": "callback",
-            "types": [
-              {
-                "kind": "function",
-                "returns": [
-                  "nil"
-                ],
-                "args": [
-                  {
-                    "name": "response",
-                    "types": [
-                      "CScriptHTTPResponse"
-                    ]
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": "function",
-        "name": "SetHTTPRequestAbsoluteTimeoutMS",
-        "available": "both",
-        "description": "Set the total timeout on the request.",
-        "returns": [
-          "bool"
-        ],
-        "args": [
-          {
-            "name": "milliseconds",
-            "types": [
-              "uint"
-            ]
-          }
-        ]
-      },
-      {
-        "kind": "function",
-        "name": "SetHTTPRequestGetOrPostParameter",
-        "available": "both",
-        "description": "Set a POST or GET parameter on the request.",
-        "returns": [
-          "bool"
-        ],
-        "args": [
-          {
-            "name": "name",
-            "types": [
-              "string"
-            ]
-          },
-          {
-            "name": "value",
-            "types": [
-              "string"
-            ]
-          }
-        ]
-      },
-      {
-        "kind": "function",
-        "name": "SetHTTPRequestHeaderValue",
-        "available": "both",
-        "description": "Set a header value on the request.",
-        "returns": [
-          "bool"
-        ],
-        "args": [
-          {
-            "name": "name",
-            "types": [
-              "string"
-            ]
-          },
-          {
-            "name": "value",
-            "types": [
-              "string"
-            ]
-          }
-        ]
-      },
-      {
-        "kind": "function",
-        "name": "SetHTTPRequestNetworkActivityTimeout",
-        "available": "both",
-        "description": "Set the network timeout on the request - this timer is reset when any data is received.",
-        "returns": [
-          "bool"
-        ],
-        "args": [
-          {
-            "name": "seconds",
-            "types": [
-              "uint"
-            ]
-          }
-        ]
-      },
-      {
-        "kind": "function",
-        "name": "SetHTTPRequestRawPostBody",
-        "available": "both",
-        "description": "Set the literal body of a post - invalid after setting a post parameter.",
-        "returns": [
-          "bool"
-        ],
-        "args": [
-          {
-            "name": "contentType",
-            "types": [
-              "string"
-            ]
-          },
-          {
-            "name": "body",
-            "types": [
-              "string"
-            ]
-          }
-        ]
       }
     ]
   },
