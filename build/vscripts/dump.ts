@@ -1,8 +1,15 @@
 import { readDump } from '../util';
 
-const reloadMessage = 'Initializing script VM...\n...done';
-export const serverDump: Dump = JSON.parse(readDump('script_reload').replace(reloadMessage, ''));
-export const clientDump: Dump = JSON.parse(readDump('cl_script_reload').replace(reloadMessage, ''));
+// vConsole can emit this warning between lines of the JSON dump.
+const luaMemoryWarning =
+  /^[ \t]*LUA Memory usage warning: The VM has hit a new high usage of [\d,]+ bytes\.[ \t]*\r?$/gm;
+
+function readVScriptDump(name: string): Dump {
+  return JSON.parse(readDump(name).replace(luaMemoryWarning, ''));
+}
+
+export const serverDump = readVScriptDump('script_reload');
+export const clientDump = readVScriptDump('cl_script_reload');
 
 export type Dump = (DumpConstant | DumpClass | DumpFunction)[];
 
